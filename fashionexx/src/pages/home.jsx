@@ -5,6 +5,7 @@ import Nav from '../components/layout/nav';
 const Home = () => {
     return ( <>
     <Nav />
+    <br />
     </> );
 }
  
